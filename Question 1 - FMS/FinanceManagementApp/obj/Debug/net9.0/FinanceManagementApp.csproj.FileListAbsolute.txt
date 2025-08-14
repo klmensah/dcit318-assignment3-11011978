@@ -1,0 +1,14 @@
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\bin\Debug\net9.0\FinanceManagementApp.exe
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\bin\Debug\net9.0\FinanceManagementApp.deps.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\bin\Debug\net9.0\FinanceManagementApp.runtimeconfig.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\bin\Debug\net9.0\FinanceManagementApp.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\bin\Debug\net9.0\FinanceManagementApp.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.AssemblyInfoInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.AssemblyInfo.cs
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.csproj.CoreCompileInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\refint\FinanceManagementApp.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\FinanceManagementApp.genruntimeconfig.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 1 - FMS\FinanceManagementApp\obj\Debug\net9.0\ref\FinanceManagementApp.dll

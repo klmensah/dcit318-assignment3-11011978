@@ -1,0 +1,14 @@
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\bin\Debug\net9.0\InventoryRecordSystem.exe
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\bin\Debug\net9.0\InventoryRecordSystem.deps.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\bin\Debug\net9.0\InventoryRecordSystem.runtimeconfig.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\bin\Debug\net9.0\InventoryRecordSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\bin\Debug\net9.0\InventoryRecordSystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.AssemblyInfoInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.AssemblyInfo.cs
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.csproj.CoreCompileInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\refint\InventoryRecordSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\InventoryRecordSystem.genruntimeconfig.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 5 - IRS\InventoryRecordSystem\obj\Debug\net9.0\ref\InventoryRecordSystem.dll

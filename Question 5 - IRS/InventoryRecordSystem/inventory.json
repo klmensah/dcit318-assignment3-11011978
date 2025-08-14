@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "Name": "Laptop",
+    "Quantity": 5,
+    "DateAdded": "2025-08-14T18:32:37.6576092+00:00"
+  },
+  {
+    "Id": 2,
+    "Name": "Mouse",
+    "Quantity": 10,
+    "DateAdded": "2025-08-14T18:32:37.66047+00:00"
+  },
+  {
+    "Id": 3,
+    "Name": "Keyboard",
+    "Quantity": 7,
+    "DateAdded": "2025-08-14T18:32:37.6604719+00:00"
+  },
+  {
+    "Id": 4,
+    "Name": "Monitor",
+    "Quantity": 3,
+    "DateAdded": "2025-08-14T18:32:37.660472+00:00"
+  },
+  {
+    "Id": 5,
+    "Name": "Printer",
+    "Quantity": 2,
+    "DateAdded": "2025-08-14T18:32:37.6604721+00:00"
+  }
+]

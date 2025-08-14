@@ -1,0 +1,14 @@
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.exe
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.deps.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.runtimeconfig.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\bin\Debug\net9.0\WarehouseInventorySystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.AssemblyInfoInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.AssemblyInfo.cs
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\refint\WarehouseInventorySystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\WarehouseInventorySystem.genruntimeconfig.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 3 - WIMS\WarehouseInventorySystem\obj\Debug\net9.0\ref\WarehouseInventorySystem.dll

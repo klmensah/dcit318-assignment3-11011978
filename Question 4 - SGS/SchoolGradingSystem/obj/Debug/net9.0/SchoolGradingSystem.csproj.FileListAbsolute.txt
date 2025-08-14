@@ -1,0 +1,14 @@
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.exe
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.deps.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.runtimeconfig.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.AssemblyInfoInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.AssemblyInfo.cs
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.csproj.CoreCompileInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\refint\SchoolGradingSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.genruntimeconfig.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 4 - SGS\SchoolGradingSystem\obj\Debug\net9.0\ref\SchoolGradingSystem.dll

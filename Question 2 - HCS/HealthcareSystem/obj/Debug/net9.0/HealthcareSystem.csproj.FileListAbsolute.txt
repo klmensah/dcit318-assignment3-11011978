@@ -1,0 +1,14 @@
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.exe
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.deps.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.runtimeconfig.json
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\bin\Debug\net9.0\HealthcareSystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.AssemblyInfoInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.AssemblyInfo.cs
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.csproj.CoreCompileInputs.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\refint\HealthcareSystem.dll
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.pdb
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\HealthcareSystem.genruntimeconfig.cache
+C:\Users\VillageTech\Documents\DCIT 318\DCIT 318 - Assignment 3\Question 2 - HCS\HealthcareSystem\obj\Debug\net9.0\ref\HealthcareSystem.dll
